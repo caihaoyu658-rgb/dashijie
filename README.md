@@ -1,6 +1,10 @@
 # 大世界 · dashijie
 
-面向浏览器的 3D 开放世界游戏，目标是让玩家打开网页就能进入一个画面细致、可连续探索的世界。当前处于设计阶段，尚无可运行版本。
+面向浏览器的 3D 开放世界游戏，目标是让玩家打开网页就能进入一个画面细致、可连续探索的世界。当前处于设计阶段，已有五个可独立预览的角色模型，尚无可运行的游戏版本。
+
+[![风屿小队的五个原创角色](assets/characters/lineup.jpg)](docs/character/CATALOG.md)
+
+[角色档案和 GLB 文件](docs/character/CATALOG.md) · [动画与接入说明](docs/character/ANIMATION.md)
 
 ## 从这里开始
 
