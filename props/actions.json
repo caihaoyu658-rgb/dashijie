@@ -1,0 +1,203 @@
+[
+  {
+    "id": "anywhere_door",
+    "name": "任意门",
+    "label": "打开任意门",
+    "glb": "animations/anywhere_door.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      -0.3,
+      0.147,
+      1.0
+    ],
+    "events": {
+      "unlock": 0.16,
+      "open": 0.28,
+      "cross": 1.6,
+      "close": 3.78,
+      "latch": 4.68
+    }
+  },
+  {
+    "id": "bamboo_copter",
+    "name": "竹蜻蜓",
+    "label": "起飞",
+    "glb": "animations/bamboo_copter.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      0.28,
+      0.44,
+      1.0
+    ],
+    "events": {
+      "spin": 0.2,
+      "lift": 0.78,
+      "bank": 1.58,
+      "land": 4.08,
+      "stop": 4.7
+    }
+  },
+  {
+    "id": "time_machine",
+    "name": "时光机",
+    "label": "穿越时空",
+    "glb": "animations/time_machine.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      3.2,
+      3.26,
+      -5.6
+    ],
+    "events": {
+      "light": 0.23,
+      "lift": 0.36,
+      "gate": 0.82,
+      "warp": 1.69,
+      "vanish": 2.62,
+      "return": 2.97,
+      "land": 4.83
+    }
+  },
+  {
+    "id": "small_light",
+    "name": "缩小灯",
+    "label": "照射缩小",
+    "glb": "animations/small_light.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      1.0,
+      0.42,
+      0.46
+    ],
+    "events": {
+      "aim": 0.34,
+      "beam": 1.13,
+      "shrink": 1.82,
+      "miniature": 3.8,
+      "off": 4.17
+    }
+  },
+  {
+    "id": "air_cannon",
+    "name": "空气炮",
+    "label": "发射空气炮",
+    "glb": "animations/air_cannon.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      -1.0,
+      0.6,
+      0.56
+    ],
+    "events": {
+      "aim": 0.22,
+      "charge": 1.12,
+      "shoot": 1.9,
+      "hit": 2.36,
+      "bounce": 2.82,
+      "land": 3.72
+    }
+  },
+  {
+    "id": "memory_bread",
+    "name": "记忆面包",
+    "label": "印题记忆",
+    "glb": "animations/memory_bread.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      0.0,
+      0.78,
+      1.0
+    ],
+    "events": {
+      "press": 0.78,
+      "lift": 1.31,
+      "bite": 2.1,
+      "learn": 3.21
+    }
+  },
+  {
+    "id": "translation_konjac",
+    "name": "翻译魔芋",
+    "label": "翻译对话",
+    "glb": "animations/translation_konjac.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      0.0,
+      0.715,
+      1.0
+    ],
+    "events": {
+      "listen": 0.08,
+      "bite": 1.18,
+      "translate": 2.91
+    }
+  },
+  {
+    "id": "time_cloth",
+    "name": "时光包袱巾",
+    "label": "加速生长",
+    "glb": "animations/time_cloth.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      0.0,
+      0.62,
+      1.0
+    ],
+    "events": {
+      "cover": 1.85,
+      "advance": 2.13,
+      "reveal": 3.3,
+      "bloom": 3.78
+    }
+  },
+  {
+    "id": "pass_hoop",
+    "name": "穿透环",
+    "label": "穿过墙壁",
+    "glb": "animations/pass_hoop.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      0.43,
+      0.32,
+      1.0
+    ],
+    "events": {
+      "attach": 1.17,
+      "open": 1.28,
+      "cross": 2.51,
+      "bounce": 2.94,
+      "remove": 4.32
+    }
+  },
+  {
+    "id": "what_if_booth",
+    "name": "如果电话亭",
+    "label": "拨打电话",
+    "glb": "animations/what_if_booth.glb",
+    "clip": "Use",
+    "seconds": 5,
+    "view": [
+      0.226,
+      0.146,
+      1.0
+    ],
+    "events": {
+      "open": 0.13,
+      "lift": 0.8,
+      "dial": 1.02,
+      "wish": 1.68,
+      "transform": 2.54,
+      "hangup": 4.1,
+      "close": 4.8
+    }
+  }
+]

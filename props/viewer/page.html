@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>哆啦A梦 · 道具使用动画</title>
+<style>
+:root{--ink:#133957;--red:#fa4943;--gold:#ffdc40;--paper:#fffcf2;--line:2.5px solid var(--ink)}
+*{box-sizing:border-box}
+html,body{margin:0;color:var(--ink);background:var(--paper);font-family:"PingFang SC","Microsoft Yahei","Noto Sans CJK SC",sans-serif;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-flow:column;height:100vh;height:100dvh;min-height:600px}
+button,a{color:inherit;font:inherit;cursor:pointer;text-decoration:none;user-select:none;touch-action:manipulation}
+button{background:transparent;border:none;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #0c70cf;outline-offset:4px}
+button:active,a:active{transform:translateY(2px)}
+button:disabled{cursor:default}
+svg{display:block}
+header,.brand,.pill,.round,.controller,#tools{display:flex;align-items:center}
+header{height:clamp(68px,9.6vh,90px);flex:none;justify-content:space-between;border-bottom:var(--line);padding:0 4.3vw;position:relative;z-index:2}
+.brand{font-weight:900;font-size:clamp(21px,2vw,32px);letter-spacing:.045em;gap:12px;-webkit-text-stroke:.6px}
+.brand svg{width:1.75em;transform:rotate(-11deg)}
+.brand small{color:#137dcc;padding-right:.45em;border-right:2px solid #99aeb1;font-size:.79em;line-height:1em}
+.pill,.round{background:var(--paper);border:var(--line);box-shadow:0 3px 0 var(--ink);font-weight:800;gap:9px;border-radius:100px;justify-content:center;transition:transform .15s,box-shadow .15s}
+.pill:hover,.round:hover{box-shadow:0 5px 0 var(--ink);transform:translateY(-2px)}
+.pill:active,.round:active{box-shadow:none;transform:translateY(3px)}
+#download{font-size:15px;padding:10px 20px;background:var(--gold)}
+#download svg{width:19px}
+main{isolation:isolate;flex:1;position:relative;overflow:hidden;background:linear-gradient(115deg,#ccf4ff 3%,#86dafa 66%,#67cbfb);border-bottom:var(--line)}
+main:before{content:"";position:absolute;inset:0;z-index:-3;background:radial-gradient(#fff9 1.3px,transparent 1.5px) 0 0 / 15px 15px;mask-image:linear-gradient(136deg,black,transparent 37%,transparent 70%,black)}
+#sky{position:absolute;inset:auto 0 -1px;width:100%;height:46%;z-index:-1;pointer-events:none}
+#sky circle{opacity:.9}
+#hero{position:relative;width:min(88vw,1420px);height:100%;margin:auto;display:flex;align-items:center}
+#copy{width:41%;position:relative;z-index:1;padding-left:3%;padding-bottom:3%}
+#number{display:inline-block;position:relative;background:var(--gold);font:bold italic clamp(17px,1.5vw,24px)/1 Arial,sans-serif;letter-spacing:.04em;transform:rotate(-4deg);border:var(--line);padding:7px 16px;box-shadow:0 2px var(--ink);border-radius:9px}
+#title{font-size:min(6.35vw,10vh,96px);margin:.24em 0 .22em;letter-spacing:.025em;line-height:1.22;white-space:nowrap;text-shadow:2px 4px white;font-weight:800;-webkit-text-stroke:.009em}
+#title.long{font-size:min(5.9vw,9vh,85px)}
+#story{font-size:clamp(15px,min(1.5vw,2.7vh),23px);font-weight:600;margin:0;line-height:1.7;letter-spacing:.02em;max-width:19em;text-wrap:balance}
+#size{font-size:clamp(12px,1vw,16px);font-weight:600;letter-spacing:.025em;margin-top:1.05em;color:#2d5976;font-variant-numeric:tabular-nums}
+.controller{gap:14px;margin-top:clamp(18px,4vh,40px)}
+#action{min-width:8.3em;font-size:clamp(16px,1.34vw,22px);padding:12px 26px 13px;background:var(--red);color:white}
+#action svg{width:1em;height:1em}
+.round{width:45px;height:45px}
+.round svg{width:22px}
+#stage{position:relative;align-self:stretch;flex:1;min-width:0;isolation:isolate}
+#halo{aspect-ratio:1;width:min(47vw,63vh);background:#ffffff66;border:2.5px solid #ffffffb8;position:absolute;transform:translate(-50%,-50%);left:50%;top:47%;border-radius:100%;z-index:-1}
+#halo:before{content:"";position:absolute;inset:4.3%;border:2px dashed #fff9;border-radius:100%}
+#sparkles{position:absolute;inset:-3%;height:106%;width:106%;overflow:visible}
+#gl,#flat{position:absolute;top:0;left:0;width:100%;height:93%;display:block;cursor:grab;z-index:1}
+#gl:active{cursor:grabbing}
+#flat{object-fit:contain;pointer-events:none}
+[hidden]{display:none!important}
+#shadow{background:radial-gradient(ellipse,#1680b843,transparent 67%);width:48%;position:absolute;height:8%;top:84%;left:26%;z-index:-1}
+#hint{position:absolute;bottom:3.3%;left:50%;transform:translateX(-50%);font-weight:600;font-size:13px;letter-spacing:.06em;white-space:nowrap;color:#3b6c8d;display:flex;align-items:center;gap:7px}
+#hint svg{width:24px}
+#tools{position:absolute;right:2vw;top:50%;transform:translateY(-50%);gap:13px;flex-direction:column;z-index:2}
+nav{padding:clamp(15px,2.7vh,38px) 3.4vw clamp(16px,3vh,42px);display:flex;justify-content:center;gap:clamp(6px,1vw,20px);overflow:auto;flex:none;overscroll-behavior-x:contain;scrollbar-width:thin}
+.tile{position:relative;display:flex;flex:1 0 0;flex-direction:column;align-items:center;min-width:0;max-width:152px;justify-content:center;font-size:clamp(12px,1.05vw,18px);gap:5px;padding:6px 0 10px;line-height:1.4;font-weight:bold;white-space:nowrap;background:#fff;border:2px solid #c7d6dc;border-radius:18px;transition:background .2s,transform .17s}
+.tile:hover{background:#f0f9ff;transform:translateY(-3px)}
+.tile[aria-pressed=true]{transform:translateY(-4px);background:#ffe365;border:var(--line);box-shadow:0 4px var(--ink)}
+.tile img{width:90%;height:min(6.1vw,11vh,102px);display:block;object-fit:contain;filter:drop-shadow(0 3px 1.5px #55431c1c)}
+@media(max-width:1000px){nav{justify-content:flex-start} .tile{flex:0 0 94px}.tile img{height:70px} #copy{padding-left:0}#hero{width:88vw}#tools{right:1vw}.round{width:39px;height:39px}#title.long{font-size:5.7vw}}
+@media(max-width:730px) and (orientation:portrait){
+body{min-height:630px}
+header{height:62px;padding:0 4vw}.brand{gap:7px;font-size:19px}.brand small{display:none}
+#download{font-size:13px;padding:8px 12px;gap:6px} #download svg{width:16px}
+#hero{width:100%;flex-direction:column-reverse;justify-content:space-between}
+#stage{flex:1;min-height:0} #copy{padding:0 6% 19px;width:100%}
+#title,#title.long{display:inline-block;font-size:clamp(29px,8.6vw,46px);margin:0 0 8px;text-shadow:1px 2px white}
+#number{font-size:13px;top:-6px;padding:6px 9px;margin-right:12px;border-width:2px}
+#story{font-size:14px;max-width:100%;line-height:1.45}#size{font-size:12px;margin:6px 0 0}
+.controller{margin-top:14px;gap:10px}
+#action{padding:8px 18px 9px;font-size:15px}
+#tools{right:4vw;top:20%;gap:10px}.round{width:36px;height:36px;}
+#hint{display:none}#gl,#flat{height:100%}
+#halo{top:50%;width:min(74vw,38vh)}#shadow{top:89%;height:7%}
+nav{gap:9px;padding:15px 4vw 17px}.tile{flex:0 0 85px;padding:5px 0 7px;border-radius:14px}.tile img{height:clamp(45px,7vh,74px)}
+main{background:linear-gradient(#77d2fc 0%,#e8fcff 100%)}#sky{height:33%;opacity:.64}
+}
+@media(orientation:landscape) and (max-height:590px){
+body{min-height:365px}header{height:48px}.brand{font-size:17px}#download{padding:6px 14px;font-size:12px}
+nav{padding-top:10px;padding-bottom:11px}.tile{padding:3px 0;gap:2px;min-width:68px;flex:1 0 68px;font-size:10px}.tile img{height:11vh}
+#title,#title.long{font-size:min(5.7vw,9.7vh)}#story{font-size:12px}#size{font-size:10px;margin-top:6px}#action{font-size:13px;padding:6px 18px}
+.controller{margin-top:11px}.round{width:32px;height:32px}.round svg{width:18px}#copy{padding-bottom:0}#number{font-size:12px;padding:5px 8px}#hint{display:none}
+}
+
+#timebar{display:flex;max-width:345px;margin-top:24px;gap:12px;align-items:center;color:#184765;font-weight:800;font-size:13px}
+#timebar span{font-variant-numeric:tabular-nums;white-space:nowrap}
+#seek{cursor:pointer;display:block;min-width:0;margin:0;flex:1;appearance:none;height:9px;border:1.8px solid var(--ink);border-radius:8px;background:linear-gradient(to right,var(--gold) 0% var(--done,0%),#fff var(--done,0%) 100%)}
+#seek::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:100%;background:var(--red);border:2px solid var(--ink)}
+#seek::-moz-range-thumb{width:15px;height:15px;border-radius:100%;background:var(--red);border:2px solid var(--ink)}
+.controller{margin-top:22px}
+#playlist{width:auto;height:45px;padding:0 16px;gap:6px;font-size:15px}
+#playlist[aria-pressed=true]{background:#ffdd47}
+#action{min-width:8em;padding-left:16px;padding-right:16px}
+#title{margin:.15em 0 .16em}
+#size{margin-top:.65em}
+#copy{padding-bottom:0}
+@media(max-width:1000px){.controller{gap:9px}#playlist{height:39px;font-size:13px;padding:0 12px}#action{min-width:7em}#timebar{margin-top:18px}}
+@media(max-width:730px) and (orientation:portrait){
+#download{padding:7px 10px;font-size:12px}
+#playlist{height:37px}#timebar{margin-top:11px;max-width:100%}.controller{margin-top:11px}
+#hero #title{margin:0 0 6px} #size{margin-top:4px}#copy{padding-bottom:17px}
+#halo{width:min(71vw,33vh)}
+}
+@media(orientation:landscape) and (max-height:590px){
+.controller{margin-top:9px}#timebar{font-size:10px;margin-top:9px}
+#playlist{height:32px;padding:0 10px;font-size:11px}#playlist svg{display:none}#action{min-width:6.5em;gap:5px;padding:6px 10px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">
+<svg viewBox="0 0 56 56" aria-hidden="true" stroke="#133957" stroke-width="3.2" stroke-linejoin="round">
+<path d="M6 11H50C52 33 42 49 28 49S4 33 6 11Z" fill="#0db3f0"/>
+<path d="M12 23H44C43 46 13 46 12 23Z" fill="#fff"/>
+<rect x="3" y="8" width="50" height="9" rx="4.5" fill="#ff4b42"/>
+<circle cx="28" cy="16" r="9.2" fill="#ffdb3b"/><path d="M19 14H37M28 18V24"/>
+</svg>
+<small>哆啦A梦</small>道具使用动画</div>
+<a class="pill" id="download" download>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>下载动画 GLB</a>
+</header>
+<main>
+<svg id="sky" viewBox="0 0 1500 340" preserveAspectRatio="none" aria-hidden="true">
+<path d="M-12 147Q35 113 81 167C100 91 222 89 231 186Q298 148 347 222C420 171 492 216 520 269Q622 248 673 326L681 352H-12Z" fill="#fff" opacity=".63"/>
+<path d="M-12 232Q61 202 87 266C132 187 221 202 235 270Q303 245 361 298Q456 270 492 345H-12Z" fill="#fff" opacity=".87"/>
+<path d="M1510 78C1437 60 1393 99 1390 165C1326 127 1247 171 1245 222Q1168 167 1115 254C1023 223 984 331 992 352H1510Z" fill="#fff" opacity=".63"/>
+<path d="M1510 180Q1450 172 1420 237Q1316 190 1282 272Q1209 258 1182 306Q1097 285 1068 348H1510Z" fill="#fff" opacity=".9"/>
+</svg>
+<div id="hero">
+<section id="copy" aria-live="polite"><div id="number"></div><h1 id="title"></h1><p id="story"></p><div id="size"></div>
+<div id="timebar"><input type="range" aria-label="动画进度" min="0" max="5" step="0.01" value="0" id="seek"><span id="clock">0.0 / 5.0 秒</span></div>
+<div class="controller"><button id="action" class="pill" disabled><svg viewBox="0 0 16 16" fill="currentColor"><path id="playIcon" d="M3 1L15 8L3 15Z"/></svg><span id="actionLabel"></span></button>
+<button id="playlist" class="round" aria-label="连续播放全部道具" aria-pressed="false" title="从当前道具开始连续播放"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8a8 8 0 0 0-15 1M19 3v5h-5M5 16a8 8 0 0 0 15-1M5 21v-5h5"/></svg>连播</button>
+<button id="reset" class="round" aria-label="复位并回到开头" title="复位并回到开头"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg></button></div>
+</section>
+<div id="stage">
+<div id="halo"><svg id="sparkles" aria-hidden="true" viewBox="0 0 500 500"><defs><path id="star" d="M0 -30Q4 -4 23 0Q4 4 0 30Q-4 4 -23 0Q-4 -4 0 -30Z" stroke-linejoin="round"/></defs>
+<use href="#star" transform="translate(38 100) rotate(-9)" stroke="#133957" stroke-width="2.7" fill="#ffdb3d"/>
+<use href="#star" transform="translate(71 61) scale(.53)" fill="#fff"/>
+<use href="#star" transform="translate(445 382) rotate(12) scale(.89)" fill="#ffdb3d" stroke="#133957" stroke-width="2.7"/>
+<use href="#star" transform="translate(480 348) scale(.64)" fill="#fff"/>
+<use href="#star" transform="translate(422 76) scale(.5)" fill="#fff"/>
+<use href="#star" transform="translate(85 416) scale(.65)" fill="#fff"/>
+</svg></div>
+<div id="shadow"></div><canvas id="gl" aria-label="拖动旋转模型，滚轮或双指缩放"></canvas><img id="flat" alt="">
+<div id="hint"><svg viewBox="0 0 28 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5a12 5 0 1 1-2 7M6 1v5H1"/></svg>拖动旋转 · 滚轮缩放</div></div>
+</div>
+<div id="tools"><button class="round" id="next" aria-label="下一件" title="下一件 →"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4L15 11L8 18"/></svg></button><button class="round" id="prev" aria-label="上一件" title="上一件 ←"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4L7 11L14 18"/></svg></button></div>
+</main>
+<nav aria-label="所有道具" id="bar"></nav>
+<script>const catalog=__CATALOG__;</script>
+<script>__CODE__</script>
+</body></html>
