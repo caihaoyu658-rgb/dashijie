@@ -10,6 +10,8 @@
 
 [十件道具与接入说明](props/README.md) · [50 秒有声演示](props/props-use.mp4) · [离线 3D 图鉴](props/props-use.html)（下载后用浏览器打开）
 
+[筑境建造工坊离线版](building/zhujing.html) · [操作指南](docs/building/README.md)（选择 **Download raw file** 后用浏览器打开）
+
 ## 从这里开始
 
 - **接着上次的工作**　先读 [当前进度](docs/PROGRESS.md)，再看 [开发路线](docs/ROADMAP.md) 中对应阶段的验收条件。

@@ -1,6 +1,6 @@
 # 筑境 · 3D 建造工坊
 
-面向桌面和触屏浏览器的单人建造沙盒。构建后的 `dist/index.html` 内含程序、模型、纹理和图标，下载后用支持 WebGL 2 的浏览器打开即可。无需联网或登录。
+面向桌面和触屏浏览器的单人建造沙盒。可直接下载[离线版](../../building/zhujing.html)。构建后的 `dist/index.html` 内含程序、模型、纹理和图标，下载后用支持 WebGL 2 的浏览器打开即可。无需联网或登录。
 
 ## 第一次搭建
 
@@ -48,7 +48,7 @@ npm ci
 npm run dev
 ```
 
-`npm run build` 会生成独立 HTML。`npm test` 验证模板、构件尺寸、吸附、复制和文件校验。`npm run test:ui` 会构建并用无头 Chromium 测试界面，默认使用 /usr/bin/chromium，可设置 CHROME_BIN 指定浏览器路径。输出的测试截图放在 .checks 中。
+`npm run build` 会生成独立 HTML。更新离线版时将 `dist/index.html` 复制到 `building/zhujing.html`。`npm test` 验证模板、构件尺寸、吸附、复制和文件校验。`npm run test:ui` 会构建并用无头 Chromium 测试界面，默认使用 /usr/bin/chromium，可设置 CHROME_BIN 指定浏览器路径。输出的测试截图放在 .checks 中。
 
 ## 添加新构件
 
