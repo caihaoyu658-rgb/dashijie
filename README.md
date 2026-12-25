@@ -4,7 +4,9 @@
 
 [![风屿小队的五个原创角色](assets/characters/lineup.jpg)](docs/character/CATALOG.md)
 
-[角色档案和 GLB 文件](docs/character/CATALOG.md) · [动画与接入说明](docs/character/ANIMATION.md)
+[离线角色展厅](assets/characters/gallery.html) · [角色档案和 GLB 文件](docs/character/CATALOG.md) · [动画与接入说明](docs/character/ANIMATION.md)
+
+在 GitHub 打开展厅文件，选择 **Download raw file** 保存到设备，再用支持 WebGL 2 的浏览器打开。展厅已内嵌五个角色，可以切换、旋转、缩放和播放动作。
 
 ## 从这里开始
 

@@ -7,6 +7,7 @@
 - 建立项目文档、角色档案和跨模块联调清单。
 - 交付[风屿小队](character/CATALOG.md)的五个独立 GLB。每个文件含 Idle 和 Walk 两段原地节点动画。
 - 核对模型结构、顶点色、地面位置和动作首尾。使用 Blender 导入并渲染合照，使用 Mesa GLES 3 验证展厅着色器和动作采样。尚未实测手机浏览器操作。
+- 已将[离线角色展厅](../assets/characters/gallery.html)加入仓库，内嵌本批次的五个 GLB。
 
 ## 接下来
 
