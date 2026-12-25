@@ -6,6 +6,7 @@
 
 - **接着上次的工作**　先读 [当前进度](docs/PROGRESS.md)，再看 [开发路线](docs/ROADMAP.md) 中对应阶段的验收条件。
 - **讨论游戏体验**　从 [游戏设计](docs/GAME_DESIGN.md) 里的第一段试玩路线开始。
+- **设计角色**　查看 [角色文档](docs/character/README.md)，了解角色设定、模型动画与地图联调要求。
 - **准备开发**　阅读 [协作规范](AGENTS.md)、[技术架构](docs/ARCHITECTURE.md) 和 [决策记录](docs/DECISIONS.md)。
 - **联调与排错**　查看 [通信协议](docs/API.md) 和 [问题记录](docs/BUGS.md)。
 
