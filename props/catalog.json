@@ -1,0 +1,282 @@
+[
+  {
+    "id": "anywhere_door",
+    "name": "任意门",
+    "glb": "models/anywhere_door.glb",
+    "icon": "icons/anywhere_door.png",
+    "size_m": [
+      1.183,
+      2.0905,
+      0.488
+    ],
+    "view": [
+      0.46,
+      0.24,
+      1
+    ],
+    "nodes": {
+      "DoorHinge": [
+        0.47,
+        0.0,
+        0.061
+      ],
+      "Portal": [
+        0.0,
+        1.016,
+        0.0
+      ],
+      "KnobGrip": [
+        -0.313,
+        0.996,
+        0.18
+      ]
+    },
+    "animation": {
+      "clip": "Open",
+      "seconds": 0.9,
+      "loop": false
+    }
+  },
+  {
+    "id": "bamboo_copter",
+    "name": "竹蜻蜓",
+    "glb": "models/bamboo_copter.glb",
+    "icon": "icons/bamboo_copter.png",
+    "size_m": [
+      0.2706,
+      0.1385,
+      0.06
+    ],
+    "view": [
+      0.32,
+      0.68,
+      1
+    ],
+    "nodes": {
+      "Rotor": [
+        0.0,
+        0.128,
+        0.0
+      ]
+    },
+    "animation": {
+      "clip": "Spin",
+      "seconds": 0.4,
+      "loop": true
+    }
+  },
+  {
+    "id": "time_machine",
+    "name": "时光机",
+    "glb": "models/time_machine.glb",
+    "icon": "icons/time_machine.png",
+    "size_m": [
+      1.53,
+      1.508,
+      2.27
+    ],
+    "view": [
+      3.7,
+      3.95,
+      -4
+    ],
+    "nodes": {
+      "Seat": [
+        0.0,
+        0.58,
+        -0.068
+      ],
+      "Lamp": [
+        -0.566,
+        1.382,
+        0.744
+      ]
+    }
+  },
+  {
+    "id": "small_light",
+    "name": "缩小灯",
+    "glb": "models/small_light.glb",
+    "icon": "icons/small_light.png",
+    "size_m": [
+      0.084,
+      0.084,
+      0.188
+    ],
+    "view": [
+      1,
+      0.64,
+      0.75
+    ],
+    "nodes": {
+      "Grip": [
+        0.0,
+        0.042,
+        -0.042
+      ],
+      "Muzzle": [
+        0.0,
+        0.042,
+        0.094
+      ]
+    }
+  },
+  {
+    "id": "air_cannon",
+    "name": "空气炮",
+    "glb": "models/air_cannon.glb",
+    "icon": "icons/air_cannon.png",
+    "size_m": [
+      0.182,
+      0.182,
+      0.264
+    ],
+    "view": [
+      1,
+      0.62,
+      0.88
+    ],
+    "nodes": {
+      "Grip": [
+        0.0,
+        0.091,
+        -0.058
+      ],
+      "Muzzle": [
+        0.0,
+        0.091,
+        0.132
+      ]
+    }
+  },
+  {
+    "id": "memory_bread",
+    "name": "记忆面包",
+    "glb": "models/memory_bread.glb",
+    "icon": "icons/memory_bread.png",
+    "size_m": [
+      0.113537,
+      0.0226,
+      0.123943
+    ],
+    "view": [
+      0.32,
+      1.65,
+      0.62
+    ],
+    "nodes": {
+      "Grip": [
+        0.0,
+        0.011,
+        0.038
+      ]
+    }
+  },
+  {
+    "id": "translation_konjac",
+    "name": "翻译魔芋",
+    "glb": "models/translation_konjac.glb",
+    "icon": "icons/translation_konjac.png",
+    "size_m": [
+      0.148956,
+      0.047394,
+      0.079721
+    ],
+    "view": [
+      0.72,
+      0.91,
+      1
+    ],
+    "nodes": {
+      "Grip": [
+        0.0,
+        0.020102,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "time_cloth",
+    "name": "时光包袱巾",
+    "glb": "models/time_cloth.glb",
+    "icon": "icons/time_cloth.png",
+    "size_m": [
+      0.921462,
+      0.245572,
+      0.920989
+    ],
+    "view": [
+      0.42,
+      1.53,
+      1
+    ],
+    "nodes": {
+      "WrapCenter": [
+        0.0,
+        0.085538,
+        0.0
+      ]
+    }
+  },
+  {
+    "id": "pass_hoop",
+    "name": "穿透环",
+    "glb": "models/pass_hoop.glb",
+    "icon": "icons/pass_hoop.png",
+    "size_m": [
+      1.062,
+      1.062,
+      0.082
+    ],
+    "view": [
+      0.77,
+      0.41,
+      1
+    ],
+    "nodes": {
+      "Portal": [
+        0.0,
+        0.531,
+        0.0
+      ],
+      "WallContact": [
+        0.0,
+        0.531,
+        -0.041
+      ]
+    }
+  },
+  {
+    "id": "what_if_booth",
+    "name": "如果电话亭",
+    "glb": "models/what_if_booth.glb",
+    "icon": "icons/what_if_booth.png",
+    "size_m": [
+      1.217,
+      2.2435,
+      1.228
+    ],
+    "view": [
+      0.34,
+      0.18,
+      1
+    ],
+    "nodes": {
+      "Receiver": [
+        -0.337,
+        1.272,
+        -0.297
+      ],
+      "DoorHinge": [
+        -0.488,
+        0.16,
+        0.568
+      ]
+    },
+    "animation": {
+      "clip": "Open",
+      "seconds": 0.9,
+      "loop": false
+    }
+  }
+]

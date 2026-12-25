@@ -1,10 +1,14 @@
 # 大世界 · dashijie
 
-面向浏览器的 3D 开放世界游戏，目标是让玩家打开网页就能进入一个画面细致、可连续探索的世界。开放世界玩法处于设计阶段。仓库已有五个可独立预览的角色模型，以及可离线运行的[筑境建造工坊](docs/building/README.md)。
+面向浏览器的 3D 开放世界游戏，目标是让玩家打开网页就能进入一个画面细致、可连续探索的世界。开放世界玩法处于设计阶段。目前可以预览五个角色和十件带使用动画的道具，也可以独立运行[筑境建造工坊](docs/building/README.md)。
 
 [![风屿小队的五个原创角色](assets/characters/lineup.jpg)](docs/character/CATALOG.md)
 
-[角色档案和 GLB 文件](docs/character/CATALOG.md) · [动画与接入说明](docs/character/ANIMATION.md)
+[离线角色展厅](assets/characters/gallery.html) · [角色档案和 GLB 文件](docs/character/CATALOG.md) · [动画与接入说明](docs/character/ANIMATION.md)
+
+在 GitHub 打开展厅文件，选择 **Download raw file** 保存到设备，再用支持 WebGL 2 的浏览器打开。展厅已内嵌五个角色，可以切换、旋转、缩放和播放动作。
+
+[十件道具与接入说明](props/README.md) · [50 秒有声演示](props/props-use.mp4) · [离线 3D 图鉴](props/props-use.html)（下载后用浏览器打开）
 
 ## 从这里开始
 
@@ -33,3 +37,5 @@ npm run build
 
 - `npm test` 检查蓝图、吸附、成排复制和工程文件。
 - `npm run test:ui` 重新构建并执行 Chromium 界面测试。默认使用 `/usr/bin/chromium`，其他路径请设置 `CHROME_BIN`。
+
+当前没有游戏主程序的安装、启动或测试命令。道具图鉴的构建和验证步骤见[道具说明](props/README.md)。
