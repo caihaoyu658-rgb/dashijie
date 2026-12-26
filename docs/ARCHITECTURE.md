@@ -10,6 +10,10 @@
 
 [地图工程](../maps/tsukimidai/README.md)有独立的依赖和构建入口。`world/kit.js` 批量生成街区几何体并记录碰撞边界，`world/main.js` 负责角色移动和室内外切换，`world/camera.js` 检测镜头遮挡。`build.mjs` 将场景、脚本与界面打包到单个 HTML 文件。
 
+## 已实现的独立星澜城地图
+
+[星澜城工程](../maps/lunavia/README.md)使用独立的 Three.js 和 Vite 构建入口。`src/world.js` 组装城市，`src/spatial.js` 负责米制地表与室内通行，`src/tour.js` 管理第一视角。住宅家具按距离加载，塔楼按所选楼层加载室内模型。地图和漫游共用场景。
+
 下面的开放世界模块划分仍在评审，最终引擎待定。
 
 ## 候选模块与边界
