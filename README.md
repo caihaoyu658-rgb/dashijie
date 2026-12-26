@@ -1,6 +1,6 @@
 # 大世界 · dashijie
 
-面向浏览器的 3D 开放世界游戏，目标是让玩家打开网页就能进入一个画面细致、可连续探索的世界。开放世界玩法处于设计阶段。目前可以预览五个角色和十件带使用动画的道具，也可以独立运行[筑境建造工坊](docs/building/README.md)。
+面向浏览器的 3D 开放世界游戏，目标是让玩家打开网页就能进入一个画面细致、可连续探索的世界。开放世界玩法处于设计阶段。目前可以预览五个角色和十件带使用动画的道具，也可以独立运行[筑境建造工坊](docs/building/README.md)和[月见台 3D 地图](maps/tsukimidai/README.md)。
 
 [![风屿小队的五个原创角色](assets/characters/lineup.jpg)](docs/character/CATALOG.md)
 
@@ -11,6 +11,8 @@
 [十件道具与接入说明](props/README.md) · [50 秒有声演示](props/props-use.mp4) · [离线 3D 图鉴](props/props-use.html)（下载后用浏览器打开）
 
 [筑境建造工坊离线版](building/zhujing.html) · [操作指南](docs/building/README.md)（选择 **Download raw file** 后用浏览器打开）
+
+[月见台漫步离线版](maps/tsukimidai/index.html) · [实机画面与操作说明](maps/tsukimidai/README.md)（选择 **Download raw file** 后用浏览器打开）
 
 ## 从这里开始
 

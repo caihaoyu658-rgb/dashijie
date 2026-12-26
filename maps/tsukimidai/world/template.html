@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#78cbfc">
+<title>月见台漫步 · 3D 街区</title>
+<style>/* MAP_STYLES */</style>
+</head>
+<body>
+<div id="game"><canvas id="screen" aria-label="月见台三维街区"></canvas></div>
+<div id="hud">
+  <div id="area">
+    <div class="location"><svg viewBox="0 0 32 36"><path d="M16 33C12 29 3.7 20.5 3.7 13.9a12.3 12.3 0 0 1 24.6 0C28.3 20.5 20 29 16 33Z" fill="#ff6545" stroke="#fff" stroke-width="2.8"/><circle cx="16" cy="14" r="4.8" fill="#fff8dd"/></svg><div><small>月见台</small><strong id="areaName">大雄家</strong></div></div>
+  </div>
+  <button id="compass" title="打开街区地图 (M)" aria-label="打开街区地图"><canvas id="radar" width="340" height="340"></canvas><b>N</b>
+    <span><svg viewBox="0 0 24 24"><path d="M2 5 8 3 16 6 22 4V19L16 21 8 18 2 20ZM8 3V18M16 6V21"/></svg>地图<kbd>M</kbd></span>
+  </button>
+  <div id="hint"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走</span><i></i><span>拖动视角</span><i></i><span><kbd>Shift</kbd> 奔跑</span><i></i><span><kbd>空格</kbd> 跳跃</span></div>
+  <div id="touchHint">左侧摇杆行走，右侧滑动转向</div>
+  <div id="buttons">
+    <button id="camera" title="切换视角 (V)" aria-label="切换视角"><svg viewBox="0 0 24 24"><path d="M3.8 6.9h3.7l1.6-2.7h5.8l1.6 2.7h3.7a2 2 0 0 1 2 2v9.2a2 2 0 0 1-2 2H3.8a2 2 0 0 1-2-2V8.9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4.2"/></svg></button>
+    <button id="expand" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V4q0-1 1-1h5M15 3h5q1 0 1 1v5M21 15v5q0 1-1 1h-5M9 21H4q-1 0-1-1v-5"/></svg></button>
+    <button id="help" title="操作说明 (H)" aria-label="操作说明"><svg viewBox="0 0 24 24"><path d="M7.8 8a4.2 4.2 0 0 1 8.4.3c0 3.1-4.2 3.1-4.2 6"/><circle cx="12" cy="19" r="1.15" fill="currentColor" stroke="none"/></svg></button>
+  </div>
+  <div id="stick"><div id="thumb"></div></div>
+  <button id="jump" aria-label="跳跃"><svg viewBox="0 0 24 24"><path d="M5 11 12 4 19 11M12 5v12M6 21h12"/></svg></button>
+  <button id="door" hidden><kbd>F</kbd><span>上楼去大雄的房间</span></button>
+  <div id="note" role="status"></div>
+</div>
+<dialog id="travel">
+  <header><h2>月见台地图</h2><button class="close" aria-label="关闭">×</button></header>
+  <div class="maprow">
+    <div id="paper"><canvas id="atlas" width="1400" height="1400"></canvas><div id="labels"></div><span id="you"></span></div>
+    <div class="index"><p>选择地点，直接前往</p><div id="places"></div><button id="visit">进入大雄的房间</button></div>
+  </div>
+</dialog>
+<dialog id="manual">
+  <header><h2>漫步指南</h2><button class="close" aria-label="关闭">×</button></header>
+  <section>
+    <div><b>行走</b><span>W A S D 或方向键</span></div>
+    <div><b>奔跑与跳跃</b><span>按住 Shift 加速，空格跳跃</span></div>
+    <div><b>转动视角</b><span>拖动画面，或用 Q / E 转向</span></div>
+    <div><b>观察街景</b><span>滚轮调远近，V 切换第一人称</span></div>
+    <div><b>街区地图</b><span>M 打开地图，选择目的地</span></div>
+    <div><b>大雄的房间</b><span>在大雄家院内按 F 上楼，在房间按 F 返回</span></div>
+    <div><b>回到起点</b><span>R 回到大雄家门前</span></div>
+    <p>触屏时用左侧摇杆移动，推到最外圈可奔跑。向任意方向滑动画面就能环顾四周。</p>
+    <button id="reset">回到大雄家</button>
+  </section>
+</dialog>
+<div id="loading"><span></span><b>正在走进月见台…</b></div>
+<script>/* GAME_CODE */</script>
+<!-- LICENSE -->
+</body>
+</html>

@@ -6,6 +6,10 @@
 - `src/world.js` 用 Three.js 渲染场景并拾取构件。`src/placement.js` 计算吸附和成排复制。
 - `src/main.js` 管理编辑与撤销，`src/storage.js` 处理浏览器存档和工程文件校验。工坊可离线运行，没有网络协议依赖。
 
+## 已实现的独立月见台地图
+
+[地图工程](../maps/tsukimidai/README.md)有独立的依赖和构建入口。`world/kit.js` 批量生成街区几何体并记录碰撞边界，`world/main.js` 负责角色移动和室内外切换，`world/camera.js` 检测镜头遮挡。`build.mjs` 将场景、脚本与界面打包到单个 HTML 文件。
+
 下面的开放世界模块划分仍在评审，最终引擎待定。
 
 ## 候选模块与边界
